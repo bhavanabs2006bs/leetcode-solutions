@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -30,4 +31,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0012-integer-to-roman](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0012-integer-to-roman/) | Medium |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 <!---LeetCode Topics End-->
