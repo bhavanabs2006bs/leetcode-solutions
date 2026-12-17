@@ -18,12 +18,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0005-longest-palindromic-substring](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0006-zigzag-conversion](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0006-zigzag-conversion/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0008-string-to-integer-atoi/) | Medium |
+| [0010-regular-expression-matching](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0010-regular-expression-matching/) | Hard |
 | [0012-integer-to-roman](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0012-integer-to-roman/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0010-regular-expression-matching](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0010-regular-expression-matching/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Manacher
@@ -62,4 +64,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0010-regular-expression-matching](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0010-regular-expression-matching/) | Hard |
 <!---LeetCode Topics End-->
