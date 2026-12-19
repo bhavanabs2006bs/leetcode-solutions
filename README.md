@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -43,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0011-container-with-most-water](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
@@ -89,4 +91,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0015-3sum](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 <!---LeetCode Topics End-->
