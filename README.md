@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0007-reverse-integer/) | Medium |
 | [0012-integer-to-roman](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0012-integer-to-roman/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -71,10 +72,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -101,4 +104,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0015-3sum](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0016-3sum-closest/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/bhavanabs2006bs/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
